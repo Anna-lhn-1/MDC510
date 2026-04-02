@@ -1,0 +1,26 @@
+{
+  "instanceSpecifiers": [
+    {
+      "instanceSpecifier": "fusion_location_base/fusion_location_base_rootswc/FusionLocationPPort",
+      "service": "/HuaweiMDC/FunctionalSoftware/LocationInfoServiceInterface/LocationInfoIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5014",
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/LibFusionLocationPPort_DdsProvidedServiceInstance6"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "fusion_location_base/fusion_location_base_rootswc/RPortPrototype1",
+      "service": "/HuaweiMDC/FunctionalSoftware/LocationInfoServiceInterface/LocationInfoIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5015",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/LibRPortPrototype1_DdsRequiredServiceInstance7"
+        }
+      ]
+    }
+  ]
+}

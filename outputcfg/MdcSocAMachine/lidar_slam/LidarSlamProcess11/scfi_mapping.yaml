@@ -1,0 +1,12 @@
+identifier:
+  "MAPPING"
+description: "Mapping module"
+lidar_slam_base:
+  sendInstanceID:
+    LocationInfoIntf:
+        instanceId: [5,5,5,5,5,5]
+        portName: ["LidarSlamPPort","LidarSlamPPort","LidarSlamPPort","LidarSlamPPort","LidarSlamPPort","LidarSlamPPort"]
+  recvInstanceID:
+    LidarServiceInterface:
+        instanceId: [1,1,1,1,1,1]
+        portName: ["RPortPrototype1","RPortPrototype1","RPortPrototype1","RPortPrototype1","RPortPrototype1","RPortPrototype1"]

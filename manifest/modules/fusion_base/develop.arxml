@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00048.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="54713ad0-9ecd-43a4-b22f-18ae3aacc5c4">
+      <SHORT-NAME>HuaweiMDC</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE UUID="38a3b95a-92a9-434b-be6a-a69cc98a10a0">
+          <SHORT-NAME>FunctionalSoftware</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE UUID="b17b9e98-be36-4bfd-aca3-3b861d6a66a4">
+              <SHORT-NAME>Fusion</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE UUID="1d2fd44a-a530-4dd7-8d9c-ca0f08d12567">
+                  <SHORT-NAME>SwComponent</SHORT-NAME>
+                  <ELEMENTS>
+                    <EXECUTABLE UUID="6ab72d86-143f-4d17-bdf8-b8655b3e3e61">
+                      <SHORT-NAME>fusion_base</SHORT-NAME>
+                      <ROOT-SW-COMPONENT-PROTOTYPE UUID="1f9967bb-b6de-44a5-98ee-8edb3fd562fd">
+                        <SHORT-NAME>fusion_base_rootswc</SHORT-NAME>
+                        <APPLICATION-TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/HuaweiMDC/FunctionalSoftware/Fusion/SwComponent/fusion_base</APPLICATION-TYPE-TREF>
+                      </ROOT-SW-COMPONENT-PROTOTYPE>
+                    </EXECUTABLE>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

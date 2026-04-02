@@ -1,0 +1,63 @@
+enable_input_timestamp_check: true
+max_localization_miss_num : 10
+max_planning_miss_num: 10
+max_chassis_miss_num: 10
+max_acceleration_when_stopped: 0.01
+minimum_speed_resolution: 0.02
+chassis_period: 0.02
+trajectory_period: 0.1
+localization_period: 0.02
+active_controllers: LON_CONTROLLER
+active_controllers: MPC_CONTROLLER
+query_relative_time: 0.8
+minimum_speed_protection: 0.1
+
+lat_controller_conf {
+  ts: 0.02
+  cf: 155494.663
+  cr: 155494.663
+  mass_fl: 50
+  mass_fr: 50
+  mass_rl: 50
+  mass_rr: 50
+  eps: 0.01
+  matrix_q: 0.05
+  matrix_q: 0.0
+  matrix_q: 0.1
+  matrix_q: 0.0
+  max_iteration: 300
+}
+lon_controller_conf {
+  ts: 0.02
+  switch_speed: 3.0
+  switch_speed_window: 1.0
+  preview_window: 20.0
+}
+mpc_controller_conf {
+  ts: 0.02
+  cf: 77747.3315
+  cr: 155494.663
+  mass_fl: 175
+  mass_fr: 175
+  mass_rl: 225
+  mass_rr: 225
+  horizon: 50
+  sampling_time: 0.1
+  weight_lat_error: 0.1
+  weight_heading_error: 0.1
+  weight_steering_input: 1.0
+  active_model: Kinematics
+  dynamics_conf{
+    dim_x: 4
+    dim_y: 2
+    dim_u: 1
+
+  }
+  kinematics_conf{
+    dim_x: 2
+    dim_y: 2
+    dim_u: 1
+  }
+  enable_mpc_feedforward_compensation: false
+  lookahead_station: 3.0
+}

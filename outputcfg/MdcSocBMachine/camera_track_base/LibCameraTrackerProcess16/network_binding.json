@@ -1,0 +1,26 @@
+{
+  "instanceSpecifiers": [
+    {
+      "instanceSpecifier": "camera_track_base/camera_track_base_rootswc/Object2dPPort",
+      "service": "/HuaweiMDC/FunctionalSoftware/Object2dArrayServiceInterface/Object2dArrayIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5005",
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/LibObject2dPPort_DdsProvidedServiceInstance11"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "camera_track_base/camera_track_base_rootswc/RPortPrototype1",
+      "service": "/HuaweiMDC/FunctionalSoftware/Object2dArrayServiceInterface/Object2dArrayIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5006",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/LibRPortPrototype1_DdsRequiredServiceInstance11"
+        }
+      ]
+    }
+  ]
+}

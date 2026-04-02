@@ -1,0 +1,15 @@
+{
+  "instanceSpecifiers": [
+    {
+      "instanceSpecifier": "cameraswc/cameraswc_rootswc/PPortPrototype1",
+      "service": "/HuaweiMDC/PlatformServiceInterface/CameraServiceInterfacePkg/CameraDecodedServiceInterface",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5000",
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/LibPPortPrototype1_DdsProvidedServiceInstance4"
+        }
+      ]
+    }
+  ]
+}

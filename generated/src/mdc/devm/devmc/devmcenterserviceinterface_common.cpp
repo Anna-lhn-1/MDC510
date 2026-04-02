@@ -1,0 +1,14 @@
+/*
+ * Copyright (c) Huawei Technologies Co., Ltd. 2020-2025. All rights reserved.
+ */
+
+#include "mdc/devm/devmc/devmcenterserviceinterface_common.h"
+
+namespace mdc {
+namespace devm {
+namespace devmc {
+constexpr ara::com::ServiceIdentifierType DevmCenterServiceInterface::ServiceIdentifier;
+constexpr ara::com::ServiceVersionType DevmCenterServiceInterface::ServiceVersion;
+} // namespace devmc
+} // namespace devm
+} // namespace mdc

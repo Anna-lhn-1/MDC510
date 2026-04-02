@@ -1,0 +1,48 @@
+{
+  "instanceSpecifiers": [
+    {
+      "instanceSpecifier": "control_base/control_base_rootswc/ChassisCmdPPort",
+      "service": "/HuaweiMDC/PlatformServiceInterface/ChassisServiceInterface/ChassisCommandServiceInterface",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5029",
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/LibChassisCmdPPort_DdsProvidedServiceInstance12"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "control_base/control_base_rootswc/RPortPrototype1",
+      "service": "/HuaweiMDC/FunctionalSoftware/LocationInfoServiceInterface/LocationInfoIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5031",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/LibRPortPrototype1_DdsRequiredServiceInstance8"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "control_base/control_base_rootswc/RPortPrototype2",
+      "service": "/HuaweiMDC/FunctionalSoftware/PlanningResultServiceInterface/PlanningResultIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5028",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/LibRPortPrototype2_DdsRequiredServiceInstance10"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "control_base/control_base_rootswc/RPortPrototype3",
+      "service": "/HuaweiMDC/PlatformServiceInterface/ChassisServiceInterface/ChassisReportServiceInterface",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5030",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/LibRPortPrototype3_DdsRequiredServiceInstance21"
+        }
+      ]
+    }
+  ]
+}

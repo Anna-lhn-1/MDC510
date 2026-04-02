@@ -1,0 +1,9 @@
+identifier:
+  "MAPPING"
+description: "Mapping module"
+camerasurroundswc:
+  sendInstanceID:
+    CameraDecodedServiceInterface:
+        instanceId: [10]
+        portName: ["PPortPrototype1"]
+  recvInstanceID:

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00048.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="529b2642-05cf-4873-aef1-546f93bba2f7">
+      <SHORT-NAME>HuaweiMDC</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE UUID="aaf4b3c6-b308-4d74-8eeb-7a2c2cb8739d">
+          <SHORT-NAME>FunctionalSoftware</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE UUID="6d38516f-8937-46c5-b562-7d4d7b5aeb7c">
+              <SHORT-NAME>CameraLane</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE UUID="236d932a-df94-4bdc-a3cb-09f789d7a947">
+                  <SHORT-NAME>SwComponent</SHORT-NAME>
+                  <ELEMENTS>
+                    <EXECUTABLE UUID="a79d1ec0-1977-43fa-bc92-7ea67bb34c65">
+                      <SHORT-NAME>camera_lane_base</SHORT-NAME>
+                      <ROOT-SW-COMPONENT-PROTOTYPE UUID="79a52444-1e5f-4f91-9a1e-b03f439fea09">
+                        <SHORT-NAME>camera_lane_base_rootswc</SHORT-NAME>
+                        <APPLICATION-TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/HuaweiMDC/FunctionalSoftware/CameraLane/SwComponent/camera_lane_base</APPLICATION-TYPE-TREF>
+                      </ROOT-SW-COMPONENT-PROTOTYPE>
+                    </EXECUTABLE>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

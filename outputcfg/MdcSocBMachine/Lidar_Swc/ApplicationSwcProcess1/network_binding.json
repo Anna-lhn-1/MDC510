@@ -1,0 +1,15 @@
+{
+  "instanceSpecifiers": [
+    {
+      "instanceSpecifier": "Lidar_Swc/ApplicationSwcExecutable1Prototype/",
+      "service": "/HuaweiMDC/PlatformServiceInterface/LidarServiceInterface/LidarServiceInterface",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "1",
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/PPortPrototype1_DdsProvidedServiceInstance1"
+        }
+      ]
+    }
+  ]
+}

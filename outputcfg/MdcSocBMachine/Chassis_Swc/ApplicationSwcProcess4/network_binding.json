@@ -1,0 +1,26 @@
+{
+  "instanceSpecifiers": [
+    {
+      "instanceSpecifier": "Chassis_Swc/ApplicationSwcExecutable4Prototype/",
+      "service": "/HuaweiMDC/PlatformServiceInterface/ChassisServiceInterface/ChassisReportServiceInterface",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "17",
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/PPortPrototype1_DdsProvidedServiceInstance17"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "Chassis_Swc/ApplicationSwcExecutable4Prototype/",
+      "service": "/HuaweiMDC/PlatformServiceInterface/ChassisServiceInterface/ChassisCommandServiceInterface",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "12",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/RPortPrototype1_DdsRequiredServiceInstance15"
+        }
+      ]
+    }
+  ]
+}

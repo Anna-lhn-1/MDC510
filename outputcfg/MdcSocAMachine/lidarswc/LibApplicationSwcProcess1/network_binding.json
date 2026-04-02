@@ -1,0 +1,15 @@
+{
+  "instanceSpecifiers": [
+    {
+      "instanceSpecifier": "lidarswc/lidarswc_rootswc/PPortPrototype1",
+      "service": "/HuaweiMDC/PlatformServiceInterface/LidarServiceInterface/LidarServiceInterface",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5004",
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/LibPPortPrototype1_DdsProvidedServiceInstance1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+identifier:
+  "MAPPING"
+description: "Mapping module"
+camera_track_base:
+  sendInstanceID:
+    Object2dArrayIntf:
+        instanceId: [11,11]
+        portName: ["Object2dPPort","Object2dPPort"]
+  recvInstanceID:
+    Object2dArrayIntf:
+        instanceId: [9,9]
+        portName: ["RPortPrototype1","RPortPrototype1"]

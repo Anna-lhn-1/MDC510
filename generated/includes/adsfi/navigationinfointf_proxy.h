@@ -1,0 +1,162 @@
+/*
+ * Copyright (c) Huawei Technologies Co., Ltd. 2020-2025. All rights reserved.
+ */
+
+#ifndef ADSFI_NAVIGATIONINFOINTF_PROXY_H
+#define ADSFI_NAVIGATIONINFOINTF_PROXY_H
+
+#include "ara/com/internal/proxy/proxy_adapter.h"
+#include "ara/com/internal/proxy/event_adapter.h"
+#include "ara/com/internal/proxy/field_adapter.h"
+#include "ara/com/internal/proxy/method_adapter.h"
+#include "ara/com/crc_verification.h"
+#include "adsfi/navigationinfointf_common.h"
+#include <string>
+
+namespace adsfi {
+namespace proxy {
+namespace events {
+    using NavigationInfo = ara::com::internal::proxy::event::EventAdapter<::adsfi::NavigationInfo>;
+    static constexpr ara::com::internal::EntityId NavigationInfoIntfNavigationInfoId = 37457U; //NavigationInfo_event_hash
+}
+
+namespace fields {
+}
+
+namespace methods {
+
+} // namespace methods
+
+class NavigationInfoIntfProxy {
+private:
+    std::shared_ptr<ara::com::internal::proxy::ProxyAdapter> proxyAdapter;
+public:
+    using HandleType = ara::com::HandleType;
+    class ConstructionToken {
+    public:
+        explicit ConstructionToken(const std::shared_ptr<ara::com::internal::proxy::ProxyAdapter> & proxy)
+            : proxyAdapter(proxy),
+              NavigationInfo(proxyAdapter->GetProxy(), events::NavigationInfoIntfNavigationInfoId, proxyAdapter->GetHandle(), proxyAdapter->GetServiceInterfaceInfo()){
+        }
+
+        ConstructionToken(ConstructionToken&& other) = default;
+        ConstructionToken& operator=(ConstructionToken && other) = default;
+
+        ConstructionToken(const ConstructionToken&) = delete;
+        ConstructionToken& operator = (const ConstructionToken&) = delete;
+        
+        virtual ~ConstructionToken() = default;
+
+        /* Do not use such internal interfaces!!! */
+        ara::core::Result<void> InitializeAll()
+        {
+            ara::core::Result<void> initResult;
+            return initResult;
+        }
+        std::shared_ptr<ara::com::internal::proxy::ProxyAdapter> GetProxyAdapter()
+        {
+            return proxyAdapter;
+        }
+        events::NavigationInfo GetNavigationInfo() noexcept { return std::move(NavigationInfo); }
+    private:
+        std::shared_ptr<ara::com::internal::proxy::ProxyAdapter> proxyAdapter;
+        events::NavigationInfo NavigationInfo;
+    };
+
+    virtual ~NavigationInfoIntfProxy()
+    {
+        NavigationInfo.UnsetReceiveHandler();
+        NavigationInfo.Unsubscribe();
+
+    }
+
+    explicit NavigationInfoIntfProxy(const HandleType &handle)
+        : proxyAdapter(std::make_shared<ara::com::internal::proxy::ProxyAdapter>(::adsfi::NavigationInfoIntf::ServiceIdentifier, handle)),
+          NavigationInfo(proxyAdapter->GetProxy(), events::NavigationInfoIntfNavigationInfoId, proxyAdapter->GetHandle(), proxyAdapter->GetServiceInterfaceInfo()){
+        }
+
+    void ThrowError(const ara::core::Result<void>& result) const
+    {
+        if (!(result.HasValue())) {
+#ifndef NOT_SUPPORT_EXCEPTIONS
+            ara::core::ErrorCode errorcode(result.Error());
+            throw ara::com::ComException(std::move(errorcode));
+#else
+            std::cerr << "Error: Not support exception, create proxy failed!"<< std::endl;
+#endif
+        }
+    }
+
+    NavigationInfoIntfProxy(const NavigationInfoIntfProxy&) = delete;
+    NavigationInfoIntfProxy& operator=(const NavigationInfoIntfProxy&) = delete;
+
+    NavigationInfoIntfProxy(NavigationInfoIntfProxy&&) = default;
+    NavigationInfoIntfProxy& operator=(NavigationInfoIntfProxy&&) = default;
+    NavigationInfoIntfProxy(ConstructionToken&& token) noexcept
+        : proxyAdapter(token.GetProxyAdapter()),
+          NavigationInfo(token.GetNavigationInfo()){
+        static_cast<void>(std::move(token));
+    }
+
+    static ara::core::Result<ConstructionToken> Preconstruct(
+        const ara::com::HandleType &handle)
+    {
+        std::shared_ptr<ara::com::internal::proxy::ProxyAdapter> preProxyAdapter =
+            std::make_shared<ara::com::internal::proxy::ProxyAdapter>(
+               ::adsfi::NavigationInfoIntf::ServiceIdentifier, handle);
+        ConstructionToken token{std::move(preProxyAdapter)};
+        ara::core::Result<void> initResult {token.InitializeAll()};
+        if (initResult.HasValue()) {
+            return ara::core::Result<ConstructionToken>(std::move(token));
+        } else {
+            const ara::core::ErrorCode errorcode{initResult.Error()};
+            ara::core::Result<NavigationInfoIntfProxy::ConstructionToken> preResult{errorcode};
+            return preResult;
+        }
+    }
+
+    static ara::com::FindServiceHandle StartFindService(
+        const ara::com::FindServiceHandler<ara::com::internal::proxy::ProxyAdapter::HandleType>& handler,
+        const ara::com::InstanceIdentifier instance)
+    {
+        return ara::com::internal::proxy::ProxyAdapter::StartFindService(handler, ::adsfi::NavigationInfoIntf::ServiceIdentifier, instance);
+    }
+
+    static ara::com::FindServiceHandle StartFindService(
+        const ara::com::FindServiceHandler<ara::com::internal::proxy::ProxyAdapter::HandleType> handler,
+        const ara::core::InstanceSpecifier specifier)
+    {
+        return ara::com::internal::proxy::ProxyAdapter::StartFindService(handler, ::adsfi::NavigationInfoIntf::ServiceIdentifier, specifier);
+    }
+
+    static ara::com::ServiceHandleContainer<ara::com::internal::proxy::ProxyAdapter::HandleType> FindService(
+        const ara::com::InstanceIdentifier instance)
+    {
+        return ara::com::internal::proxy::ProxyAdapter::FindService(::adsfi::NavigationInfoIntf::ServiceIdentifier, instance);
+    }
+
+    static ara::com::ServiceHandleContainer<ara::com::internal::proxy::ProxyAdapter::HandleType> FindService(
+        const ara::core::InstanceSpecifier specifier)
+    {
+        return ara::com::internal::proxy::ProxyAdapter::FindService(::adsfi::NavigationInfoIntf::ServiceIdentifier, specifier);
+    }
+
+    static void StopFindService(const ara::com::FindServiceHandle& handle)
+    {
+        ara::com::internal::proxy::ProxyAdapter::StopFindService(handle);
+    }
+
+    HandleType GetHandle() const
+    {
+        return proxyAdapter->GetHandle();
+    }
+    bool SetEventThreadNumber(const std::uint16_t number, const std::uint16_t queueSize)
+    {
+        return proxyAdapter->SetEventThreadNumber(number, queueSize);
+    }
+    events::NavigationInfo NavigationInfo;
+};
+} // namespace proxy
+} // namespace adsfi
+
+#endif // ADSFI_NAVIGATIONINFOINTF_PROXY_H

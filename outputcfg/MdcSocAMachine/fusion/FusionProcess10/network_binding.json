@@ -1,0 +1,37 @@
+{
+  "instanceSpecifiers": [
+    {
+      "instanceSpecifier": "fusion/FusionExecutable10Prototype/",
+      "service": "/HuaweiMDC/FunctionalSoftware/Object2dArrayServiceInterface/Object2dArrayIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "11",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/RPortPrototype2_DdsRequiredServiceInstance13"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "fusion/FusionExecutable10Prototype/",
+      "service": "/HuaweiMDC/FunctionalSoftware/Object3dArrayServiceInterface/Object3dArrayIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "3",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/RPortPrototype1_DdsRequiredServiceInstance3"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "fusion/FusionExecutable10Prototype/",
+      "service": "/HuaweiMDC/FunctionalSoftware/FusionObjectArrayServiceInterface/FusionObjectArrayIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "7",
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/FusionObjectPPort_DdsProvidedServiceInstance7"
+        }
+      ]
+    }
+  ]
+}

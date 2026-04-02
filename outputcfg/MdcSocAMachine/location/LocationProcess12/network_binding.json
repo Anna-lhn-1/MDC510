@@ -1,0 +1,20 @@
+{
+  "instanceSpecifiers": [
+    {
+      "instanceSpecifier": "location/LocationExecutable12Prototype/",
+      "service": "/HuaweiMDC/FunctionalSoftware/LocationInfoServiceInterface/LocationInfoIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/RPortPrototype1_DdsRequiredServiceInstance7"
+        },
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "6",
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/FusionLocationPPort_DdsProvidedServiceInstance6"
+        }
+      ]
+    }
+  ]
+}

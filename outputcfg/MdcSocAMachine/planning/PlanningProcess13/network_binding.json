@@ -1,0 +1,59 @@
+{
+  "instanceSpecifiers": [
+    {
+      "instanceSpecifier": "planning/PlanningExecutable13Prototype/",
+      "service": "/HuaweiMDC/PlatformServiceInterface/ChassisServiceInterface/ChassisReportServiceInterface",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "17",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/RPortPrototype4_DdsRequiredServiceInstance20"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "planning/PlanningExecutable13Prototype/",
+      "service": "/HuaweiMDC/FunctionalSoftware/FusionObjectArrayServiceInterface/FusionObjectArrayIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "7",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/RPortPrototype1_DdsRequiredServiceInstance9"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "planning/PlanningExecutable13Prototype/",
+      "service": "/HuaweiMDC/FunctionalSoftware/NavigationInfoServiceInterface/NavigationInfoIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "16",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/RPortPrototype3_DdsRequiredServiceInstance19"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "planning/PlanningExecutable13Prototype/",
+      "service": "/HuaweiMDC/FunctionalSoftware/PlanningResultServiceInterface/PlanningResultIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "8",
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/PlanningPPort_DdsProvidedServiceInstance8"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "planning/PlanningExecutable13Prototype/",
+      "service": "/HuaweiMDC/FunctionalSoftware/LocationInfoServiceInterface/LocationInfoIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "6",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/RPortPrototype5_DdsRequiredServiceInstance22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "applicationName": "/HuaweiMDC/Common/Common/ApplicationSwcCompositionSwComponentType2/ApplicationSwcProcess2",
+  "services": [
+    {
+      "service": "/HuaweiMDC/PlatformServiceInterface/CameraServiceInterfacePkg/CameraDecodedServiceInterface",
+      "serviceId": 2432,
+      "events": [
+        {
+          "event": "cameraPublishDecodedEvent",
+          "id": 32426,
+          "isDpRawData": false,
+          "dataType": "/HuaweiMDC/PlatformServiceInterface/CameraMsgDataType/CameraPublishDecodedStruct",
+          "topicName": "CameraDecodedDdsEvent"
+        }
+      ],
+      "fields": [],
+      "methods": [],
+      "instances": [
+        {
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/PPortPrototype1_DdsProvidedServiceInstance4",
+          "instance": "4",
+          "vlan": "InnerEthernetPhysicalChannel",
+          "domainId": 30,
+          "network": "192.168.10.70",
+          "isClient": false,
+          "qosProfile": "default_qos.xml",
+          "events": [
+            {
+              "id": 32426,
+              "dataIds": []
+            }
+          ],
+          "fields": [],
+          "methods": []
+        }
+      ]
+    }
+  ]
+}

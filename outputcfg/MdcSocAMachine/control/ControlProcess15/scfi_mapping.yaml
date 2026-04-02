@@ -1,0 +1,18 @@
+identifier:
+  "MAPPING"
+description: "Mapping module"
+control_base:
+  sendInstanceID:
+    ChassisCommandServiceInterface:
+        instanceId: [12,12]
+        portName: ["ChassisCmdPPort","ChassisCmdPPort"]
+  recvInstanceID:
+    PlanningResultIntf:
+        instanceId: [8,8]
+        portName: ["RPortPrototype2","RPortPrototype2"]
+    ChassisReportServiceInterface:
+        instanceId: [17,17]
+        portName: ["RPortPrototype3","RPortPrototype3"]
+    LocationInfoIntf:
+        instanceId: [6,6]
+        portName: ["RPortPrototype1","RPortPrototype1"]

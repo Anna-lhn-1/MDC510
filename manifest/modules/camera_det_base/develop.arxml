@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00048.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="c012e2e9-99ce-4eea-800e-6980fceec550">
+      <SHORT-NAME>HuaweiMDC</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE UUID="10381df4-0e88-4b60-807f-a81e30ed7126">
+          <SHORT-NAME>FunctionalSoftware</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE UUID="7b4023a3-9a87-4e21-bdf6-8d4e62b7d1ee">
+              <SHORT-NAME>CameraDet</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE UUID="b95e5d4b-12c8-4aa6-875c-9c3df66bddaf">
+                  <SHORT-NAME>SwComponent</SHORT-NAME>
+                  <ELEMENTS>
+                    <EXECUTABLE UUID="9da3ad82-0115-4213-bfff-3464dd3ac0c5">
+                      <SHORT-NAME>camera_det_base</SHORT-NAME>
+                      <ROOT-SW-COMPONENT-PROTOTYPE UUID="5eb569b7-50a7-4fe3-90e6-a0ad0e056798">
+                        <SHORT-NAME>camera_det_base_rootswc</SHORT-NAME>
+                        <APPLICATION-TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/HuaweiMDC/FunctionalSoftware/CameraDet/SwComponent/camera_det_base</APPLICATION-TYPE-TREF>
+                      </ROOT-SW-COMPONENT-PROTOTYPE>
+                    </EXECUTABLE>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

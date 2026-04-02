@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00048.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="b8cd0312-a953-48a5-bd82-7872fea5a672">
+      <SHORT-NAME>HuaweiMDC</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE UUID="3c8f4416-694a-4184-b79a-a3dbc6242e29">
+          <SHORT-NAME>FunctionalSoftware</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE UUID="c95ee252-9eaf-411b-b7c3-938a9ae3358e">
+              <SHORT-NAME>LidarDet</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE UUID="eeb51f9b-9a95-467a-9910-89755879e18d">
+                  <SHORT-NAME>SwComponent</SHORT-NAME>
+                  <ELEMENTS>
+                    <EXECUTABLE UUID="d43f7757-0fc4-45a7-ad32-7ee3f53b6f87">
+                      <SHORT-NAME>lidar_det_base</SHORT-NAME>
+                      <ROOT-SW-COMPONENT-PROTOTYPE UUID="4eb5e27c-3f0d-420d-be8c-f6aa1512d298">
+                        <SHORT-NAME>lidar_det_base_rootswc</SHORT-NAME>
+                        <APPLICATION-TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/HuaweiMDC/FunctionalSoftware/LidarDet/SwComponent/lidar_det_base</APPLICATION-TYPE-TREF>
+                      </ROOT-SW-COMPONENT-PROTOTYPE>
+                    </EXECUTABLE>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

@@ -1,0 +1,107 @@
+{
+    "cluster": {
+        "cluster_1": {
+            "area": "gea",
+            "machine": "",
+            "version": "1.0.0"
+        }
+    },
+    "components": {
+        "camerasurroundswc": [
+            "cluster_1"
+        ],
+        "fusion_base": [
+            "cluster_1"
+        ],
+        "planning": [
+            "cluster_1"
+        ],
+        "camera_track_base": [
+            "cluster_1"
+        ],
+        "Chassis_Swc": [
+            "cluster_1"
+        ],
+        "lidar_track_base": [
+            "cluster_1"
+        ],
+        "navigation": [
+            "cluster_1"
+        ],
+        "Camera_Surround_Swc": [
+            "cluster_1"
+        ],
+        "cameraswc": [
+            "cluster_1"
+        ],
+        "lidar_slam": [
+            "cluster_1"
+        ],
+        "lidar_slam_base": [
+            "cluster_1"
+        ],
+        "Lidar_Swc": [
+            "cluster_1"
+        ],
+        "lidar_det": [
+            "cluster_1"
+        ],
+        "chassisswc": [
+            "cluster_1"
+        ],
+        "lidarswc": [
+            "cluster_1"
+        ],
+        "lidar_det_base": [
+            "cluster_1"
+        ],
+        "fusion_location_base": [
+            "cluster_1"
+        ],
+        "fusion": [
+            "cluster_1"
+        ],
+        "lidar_tracker": [
+            "cluster_1"
+        ],
+        "Camera_Front_Swc": [
+            "cluster_1"
+        ],
+        "control": [
+            "cluster_1"
+        ],
+        "navigation_base": [
+            "cluster_1"
+        ],
+        "lanes_det": [
+            "cluster_1"
+        ],
+        "camera_tracker": [
+            "cluster_1"
+        ],
+        "camera_det": [
+            "cluster_1"
+        ],
+        "control_base": [
+            "cluster_1"
+        ],
+        "camera_det_base": [
+            "cluster_1"
+        ],
+        "location": [
+            "cluster_1"
+        ],
+        "camera_lane_base": [
+            "cluster_1"
+        ],
+        "planning_base": [
+            "cluster_1"
+        ],
+        "Imu_Swc": [
+            "cluster_1"
+        ],
+        "imuswc": [
+            "cluster_1"
+        ]
+    }
+}

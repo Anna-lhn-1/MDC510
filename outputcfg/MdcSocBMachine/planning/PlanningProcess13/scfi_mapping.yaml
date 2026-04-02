@@ -1,0 +1,21 @@
+identifier:
+  "MAPPING"
+description: "Mapping module"
+planning_base:
+  sendInstanceID:
+    PlanningResultIntf:
+        instanceId: [8,8]
+        portName: ["PlanningPPort","PlanningPPort"]
+  recvInstanceID:
+    ChassisReportServiceInterface:
+        instanceId: [17,17]
+        portName: ["RPortPrototype4","RPortPrototype4"]
+    FusionObjectArrayIntf:
+        instanceId: [7,7]
+        portName: ["RPortPrototype1","RPortPrototype1"]
+    NavigationInfoIntf:
+        instanceId: [16,16]
+        portName: ["RPortPrototype3","RPortPrototype3"]
+    LocationInfoIntf:
+        instanceId: [6,6]
+        portName: ["RPortPrototype5","RPortPrototype5"]

@@ -1,0 +1,15 @@
+identifier:
+  "MAPPING"
+description: "Mapping module"
+lidar_det_base:
+  sendInstanceID:
+    Object3dArrayIntf:
+        instanceId: [2,2,2]
+        portName: ["Object3dPPort","Object3dPPort","Object3dPPort"]
+  recvInstanceID:
+    LocationInfoIntf:
+        instanceId: [6,6,6]
+        portName: ["RPortPrototype2","RPortPrototype2","RPortPrototype2"]
+    LidarServiceInterface:
+        instanceId: [1,1,1]
+        portName: ["RPortPrototype1","RPortPrototype1","RPortPrototype1"]

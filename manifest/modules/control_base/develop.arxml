@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00048.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="a131426e-065d-4331-8fe7-d01d8c6e198a">
+      <SHORT-NAME>HuaweiMDC</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE UUID="2f01b43c-443a-4e0c-8f28-5dd58828ae3a">
+          <SHORT-NAME>FunctionalSoftware</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE UUID="db44a2d5-19a3-4fb9-bc30-847d19e13250">
+              <SHORT-NAME>Control</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE UUID="2412af4c-fe06-4d94-8674-970c70414e2b">
+                  <SHORT-NAME>SwComponent</SHORT-NAME>
+                  <ELEMENTS>
+                    <EXECUTABLE UUID="83230e18-bd60-4e72-976c-381984768fc1">
+                      <SHORT-NAME>control_base</SHORT-NAME>
+                      <ROOT-SW-COMPONENT-PROTOTYPE UUID="e00833e4-cfa5-43d7-bb48-774108284a2d">
+                        <SHORT-NAME>control_base_rootswc</SHORT-NAME>
+                        <APPLICATION-TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/HuaweiMDC/FunctionalSoftware/Control/SwComponent/control_base</APPLICATION-TYPE-TREF>
+                      </ROOT-SW-COMPONENT-PROTOTYPE>
+                    </EXECUTABLE>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

@@ -1,0 +1,18 @@
+identifier:
+  "MAPPING"
+description: "Mapping module"
+fusion_base:
+  sendInstanceID:
+    FusionObjectArrayIntf:
+        instanceId: [7,7]
+        portName: ["FusionObjectPPort","FusionObjectPPort"]
+  recvInstanceID:
+    Object2dArrayIntf:
+        instanceId: [11,11]
+        portName: ["RPortPrototype2","RPortPrototype2"]
+    Object3dArrayIntf:
+        instanceId: [3,3]
+        portName: ["RPortPrototype1","RPortPrototype1"]
+    LocationInfoIntf:
+        instanceId: [6]
+        portName: ["RPortPrototype4"]

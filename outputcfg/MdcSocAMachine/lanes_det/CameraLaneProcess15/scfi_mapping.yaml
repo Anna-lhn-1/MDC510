@@ -1,0 +1,9 @@
+identifier:
+  "MAPPING"
+description: "Mapping module"
+camera_lane_base:
+  sendInstanceID:
+  recvInstanceID:
+    CameraDecodedServiceInterface:
+        instanceId: [4]
+        portName: ["RPortPrototype1"]

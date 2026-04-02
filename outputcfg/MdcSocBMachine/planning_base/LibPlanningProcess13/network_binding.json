@@ -1,0 +1,59 @@
+{
+  "instanceSpecifiers": [
+    {
+      "instanceSpecifier": "planning_base/planning_base_rootswc/PlanningPPort",
+      "service": "/HuaweiMDC/FunctionalSoftware/PlanningResultServiceInterface/PlanningResultIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5010",
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/LibPlanningPPort_DdsProvidedServiceInstance8"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "planning_base/planning_base_rootswc/RPortPrototype1",
+      "service": "/HuaweiMDC/FunctionalSoftware/FusionObjectArrayServiceInterface/FusionObjectArrayIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5008",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/LibRPortPrototype1_DdsRequiredServiceInstance9"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "planning_base/planning_base_rootswc/RPortPrototype3",
+      "service": "/HuaweiMDC/FunctionalSoftware/NavigationInfoServiceInterface/NavigationInfoIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5009",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/LibRPortPrototype3_DdsRequiredServiceInstance19"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "planning_base/planning_base_rootswc/RPortPrototype4",
+      "service": "/HuaweiMDC/PlatformServiceInterface/ChassisServiceInterface/ChassisReportServiceInterface",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5007",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/LibRPortPrototype4_DdsRequiredServiceInstance20"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "planning_base/planning_base_rootswc/RPortPrototype5",
+      "service": "/HuaweiMDC/FunctionalSoftware/LocationInfoServiceInterface/LocationInfoIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5011",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/LibRPortPrototype5_DdsRequiredServiceInstance22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "instanceSpecifiers": [
+    {
+      "instanceSpecifier": "fusion_base/fusion_base_rootswc/FusionObjectPPort",
+      "service": "/HuaweiMDC/FunctionalSoftware/FusionObjectArrayServiceInterface/FusionObjectArrayIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5018",
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/LibFusionObjectPPort_DdsProvidedServiceInstance7"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "fusion_base/fusion_base_rootswc/RPortPrototype1",
+      "service": "/HuaweiMDC/FunctionalSoftware/Object3dArrayServiceInterface/Object3dArrayIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5017",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/LibRPortPrototype1_DdsRequiredServiceInstance3"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "fusion_base/fusion_base_rootswc/RPortPrototype2",
+      "service": "/HuaweiMDC/FunctionalSoftware/Object2dArrayServiceInterface/Object2dArrayIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5016",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/LibRPortPrototype2_DdsRequiredServiceInstance13"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "fusion_base/fusion_base_rootswc/RPortPrototype4",
+      "service": "/HuaweiMDC/FunctionalSoftware/LocationInfoServiceInterface/LocationInfoIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5019",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/LibRPortPrototype4_DdsRequiredServiceInstance25"
+        }
+      ]
+    }
+  ]
+}

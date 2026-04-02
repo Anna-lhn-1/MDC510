@@ -1,0 +1,73 @@
+{
+  "applicationName": "/HuaweiMDC/FunctionalSoftware/CameraDet/SwComponent/camera_det_base/LibCameraDetectionProcess6",
+  "services": [
+    {
+      "service": "/HuaweiMDC/FunctionalSoftware/Object2dArrayServiceInterface/Object2dArrayIntf",
+      "serviceId": 3841,
+      "events": [
+        {
+          "event": "Object2dArray",
+          "id": 276,
+          "isDpRawData": false,
+          "dataType": "/HuaweiMDC/FunctionalSoftware/Object2dArrayMsgDataType/Object2dArray",
+          "topicName": "Object2dArrayDdsEvent"
+        }
+      ],
+      "fields": [],
+      "methods": [],
+      "instances": [
+        {
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/LibObject2dPPort_DdsProvidedServiceInstance9",
+          "instance": "5003",
+          "vlan": "InnerEthernetPhysicalChannel",
+          "domainId": 30,
+          "network": "192.168.10.70",
+          "isClient": false,
+          "qosProfile": "default_qos.xml",
+          "events": [
+            {
+              "id": 276,
+              "dataIds": []
+            }
+          ],
+          "fields": [],
+          "methods": []
+        }
+      ]
+    },
+    {
+      "service": "/HuaweiMDC/PlatformServiceInterface/CameraServiceInterfacePkg/CameraDecodedServiceInterface",
+      "serviceId": 2432,
+      "events": [
+        {
+          "event": "cameraPublishDecodedEvent",
+          "id": 32426,
+          "isDpRawData": false,
+          "dataType": "/HuaweiMDC/PlatformServiceInterface/CameraMsgDataType/CameraPublishDecodedStruct",
+          "topicName": "CameraDecodedDdsEvent"
+        }
+      ],
+      "fields": [],
+      "methods": [],
+      "instances": [
+        {
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/LibRPortPrototype1_DdsRequiredServiceInstance4",
+          "instance": "5002",
+          "vlan": "InnerEthernetPhysicalChannel",
+          "domainId": 30,
+          "network": "192.168.10.70",
+          "isClient": true,
+          "qosProfile": "default_qos.xml",
+          "events": [
+            {
+              "id": 32426,
+              "dataIds": []
+            }
+          ],
+          "fields": [],
+          "methods": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "instanceSpecifiers": [
+    {
+      "instanceSpecifier": "lidar_slam_base/lidar_slam_base_rootswc/LidarSlamPPort",
+      "service": "/HuaweiMDC/FunctionalSoftware/LocationInfoServiceInterface/LocationInfoIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5012",
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/LibLidarSlamPPort_DdsProvidedServiceInstance5"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "lidar_slam_base/lidar_slam_base_rootswc/RPortPrototype1",
+      "service": "/HuaweiMDC/PlatformServiceInterface/LidarServiceInterface/LidarServiceInterface",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5013",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/LibRPortPrototype1_DdsRequiredServiceInstance6"
+        }
+      ]
+    }
+  ]
+}

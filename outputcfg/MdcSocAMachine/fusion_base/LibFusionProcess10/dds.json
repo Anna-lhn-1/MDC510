@@ -1,0 +1,107 @@
+{
+  "applicationName": "/HuaweiMDC/FunctionalSoftware/Fusion/SwComponent/fusion_base/LibFusionProcess10",
+  "services": [
+    {
+      "service": "/HuaweiMDC/FunctionalSoftware/FusionObjectArrayServiceInterface/FusionObjectArrayIntf",
+      "serviceId": 4161,
+      "events": [
+        {
+          "event": "FusionObjectArray",
+          "id": 47851,
+          "isDpRawData": false,
+          "dataType": "/HuaweiMDC/FunctionalSoftware/FusionObjectArrayMsgDataType/FusionObjectArray",
+          "topicName": "FusionObjectArrayDdsEvent"
+        }
+      ],
+      "fields": [],
+      "methods": [],
+      "instances": [
+        {
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/LibFusionObjectPPort_DdsProvidedServiceInstance7",
+          "instance": "5018",
+          "vlan": "InnerEthernetPhysicalChannel",
+          "domainId": 30,
+          "network": "192.168.10.6",
+          "isClient": false,
+          "qosProfile": "default_qos.xml",
+          "events": [
+            {
+              "id": 47851,
+              "dataIds": []
+            }
+          ],
+          "fields": [],
+          "methods": []
+        }
+      ]
+    },
+    {
+      "service": "/HuaweiMDC/FunctionalSoftware/Object2dArrayServiceInterface/Object2dArrayIntf",
+      "serviceId": 3841,
+      "events": [
+        {
+          "event": "Object2dArray",
+          "id": 276,
+          "isDpRawData": false,
+          "dataType": "/HuaweiMDC/FunctionalSoftware/Object2dArrayMsgDataType/Object2dArray",
+          "topicName": "Object2dArrayDdsEvent"
+        }
+      ],
+      "fields": [],
+      "methods": [],
+      "instances": [
+        {
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/LibRPortPrototype2_DdsRequiredServiceInstance13",
+          "instance": "5016",
+          "vlan": "InnerEthernetPhysicalChannel",
+          "domainId": 30,
+          "network": "192.168.10.6",
+          "isClient": true,
+          "qosProfile": "default_qos.xml",
+          "events": [
+            {
+              "id": 276,
+              "dataIds": []
+            }
+          ],
+          "fields": [],
+          "methods": []
+        }
+      ]
+    },
+    {
+      "service": "/HuaweiMDC/FunctionalSoftware/Object3dArrayServiceInterface/Object3dArrayIntf",
+      "serviceId": 3842,
+      "events": [
+        {
+          "event": "Object3dArray",
+          "id": 52922,
+          "isDpRawData": false,
+          "dataType": "/HuaweiMDC/FunctionalSoftware/Object3dArrayMsgDataType/Object3dArray",
+          "topicName": "Object3dArrayDdsEvent"
+        }
+      ],
+      "fields": [],
+      "methods": [],
+      "instances": [
+        {
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/LibRPortPrototype1_DdsRequiredServiceInstance3",
+          "instance": "5017",
+          "vlan": "InnerEthernetPhysicalChannel",
+          "domainId": 30,
+          "network": "192.168.10.6",
+          "isClient": true,
+          "qosProfile": "default_qos.xml",
+          "events": [
+            {
+              "id": 52922,
+              "dataIds": []
+            }
+          ],
+          "fields": [],
+          "methods": []
+        }
+      ]
+    }
+  ]
+}

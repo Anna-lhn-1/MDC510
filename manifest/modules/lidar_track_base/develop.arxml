@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00048.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="fb508265-b7a5-4d3b-a87a-49eeb5c6e5de">
+      <SHORT-NAME>HuaweiMDC</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE UUID="8656c1ab-1562-457a-a817-7515a21a27e9">
+          <SHORT-NAME>FunctionalSoftware</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE UUID="58172b8c-a839-4747-bdc8-9cdaa703c59a">
+              <SHORT-NAME>LidarTrack</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE UUID="16f49bb5-93ad-483f-b2e6-652a3f110558">
+                  <SHORT-NAME>SwComponent</SHORT-NAME>
+                  <ELEMENTS>
+                    <EXECUTABLE UUID="db16dacd-3c19-4ba9-8344-d0b863a10c7b">
+                      <SHORT-NAME>lidar_track_base</SHORT-NAME>
+                      <ROOT-SW-COMPONENT-PROTOTYPE UUID="f9b3f0d7-9b7d-424b-8bb1-c1f1fd4c213b">
+                        <SHORT-NAME>lidar_track_base_rootswc</SHORT-NAME>
+                        <APPLICATION-TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/HuaweiMDC/FunctionalSoftware/LidarTrack/SwComponent/lidar_track_base</APPLICATION-TYPE-TREF>
+                      </ROOT-SW-COMPONENT-PROTOTYPE>
+                    </EXECUTABLE>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00048.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="10b2a09f-a6a0-4ccc-adf5-601f504eb906">
+      <SHORT-NAME>HuaweiMDC</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE UUID="747e6d58-f489-4daf-a19f-28055848638f">
+          <SHORT-NAME>exe_manifests</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE UUID="cbf7eecd-0f04-443e-9922-81bb6cbda9d9">
+              <SHORT-NAME>swcs</SHORT-NAME>
+              <ELEMENTS>
+                <ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE UUID="3effd109-c3db-408b-b901-e8a909f5a0b9">
+                  <SHORT-NAME>lidarswc</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG>
+                        <SD GID="_ExtensionKey">isUser</SD>
+                        <SD GID="_Type">java.lang.Boolean</SD>
+                        <SD GID="_Value">true</SD>
+                      </SDG>
+                      <SDG>
+                        <SD GID="_ExtensionKey">libName</SD>
+                        <SD GID="_Type">java.lang.String</SD>
+                        <SD GID="_Value">lidarswc</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <PORTS>
+                    <P-PORT-PROTOTYPE UUID="987baf1d-7efb-4c1b-9289-9cf5ed1a48d5">
+                      <SHORT-NAME>PPortPrototype1</SHORT-NAME>
+                      <PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/HuaweiMDC/PlatformServiceInterface/LidarServiceInterface/LidarServiceInterface</PROVIDED-INTERFACE-TREF>
+                    </P-PORT-PROTOTYPE>
+                  </PORTS>
+                </ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
+                <ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE UUID="6a5251b2-748c-4ddb-8e0d-8c6ec7c7cd16">
+                  <SHORT-NAME>cameraswc</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG>
+                        <SD GID="_ExtensionKey">libName</SD>
+                        <SD GID="_Type">java.lang.String</SD>
+                        <SD GID="_Value">cameraswc</SD>
+                      </SDG>
+                      <SDG>
+                        <SD GID="_ExtensionKey">isUser</SD>
+                        <SD GID="_Type">java.lang.Boolean</SD>
+                        <SD GID="_Value">true</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <PORTS>
+                    <P-PORT-PROTOTYPE UUID="566d1970-6b72-4487-9d16-813ef52ef291">
+                      <SHORT-NAME>PPortPrototype1</SHORT-NAME>
+                      <PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/HuaweiMDC/PlatformServiceInterface/CameraServiceInterfacePkg/CameraDecodedServiceInterface</PROVIDED-INTERFACE-TREF>
+                    </P-PORT-PROTOTYPE>
+                  </PORTS>
+                </ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
+                <ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE UUID="afab81ff-00bf-42d8-a9e9-65ae3ccc254c">
+                  <SHORT-NAME>gnssswc</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG>
+                        <SD GID="_ExtensionKey">isUser</SD>
+                        <SD GID="_Type">java.lang.Boolean</SD>
+                        <SD GID="_Value">true</SD>
+                      </SDG>
+                      <SDG>
+                        <SD GID="_ExtensionKey">libName</SD>
+                        <SD GID="_Type">java.lang.String</SD>
+                        <SD GID="_Value">gnssswc</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <PORTS>
+                    <P-PORT-PROTOTYPE UUID="af72b3c3-dc66-43b3-b6d0-b7ed16eac1c4">
+                      <SHORT-NAME>PPortPrototype1</SHORT-NAME>
+                      <PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/HuaweiMDC/PlatformServiceInterface/GnssInfoServiceInterface/GnssInfoServiceInterface</PROVIDED-INTERFACE-TREF>
+                    </P-PORT-PROTOTYPE>
+                  </PORTS>
+                </ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
+                <ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE UUID="7c237b77-f387-49e8-9848-e4971c2da71b">
+                  <SHORT-NAME>chassisswc</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG>
+                        <SD GID="_ExtensionKey">isUser</SD>
+                        <SD GID="_Type">java.lang.Boolean</SD>
+                        <SD GID="_Value">true</SD>
+                      </SDG>
+                      <SDG>
+                        <SD GID="_ExtensionKey">libName</SD>
+                        <SD GID="_Type">java.lang.String</SD>
+                        <SD GID="_Value">chassisswc</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <PORTS>
+                    <P-PORT-PROTOTYPE UUID="07146ed2-fd1d-4a94-b7b5-b440038b95b1">
+                      <SHORT-NAME>PPortPrototype1</SHORT-NAME>
+                      <PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/HuaweiMDC/PlatformServiceInterface/ChassisServiceInterface/ChassisReportServiceInterface</PROVIDED-INTERFACE-TREF>
+                    </P-PORT-PROTOTYPE>
+                    <R-PORT-PROTOTYPE UUID="0c5e3d05-7768-4e97-8956-9e40ab6847dd">
+                      <SHORT-NAME>RPortPrototype1</SHORT-NAME>
+                      <REQUIRED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/HuaweiMDC/PlatformServiceInterface/ChassisServiceInterface/ChassisCommandServiceInterface</REQUIRED-INTERFACE-TREF>
+                    </R-PORT-PROTOTYPE>
+                  </PORTS>
+                </ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
+                <ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE UUID="c83ca83b-d02b-4daf-aaa8-d769de960284">
+                  <SHORT-NAME>radarswc</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG>
+                        <SD GID="_ExtensionKey">isUser</SD>
+                        <SD GID="_Type">java.lang.Boolean</SD>
+                        <SD GID="_Value">true</SD>
+                      </SDG>
+                      <SDG>
+                        <SD GID="_ExtensionKey">libName</SD>
+                        <SD GID="_Type">java.lang.String</SD>
+                        <SD GID="_Value">radarswc</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <PORTS>
+                    <P-PORT-PROTOTYPE UUID="01178567-67d8-41b3-b106-0f20c80cb311">
+                      <SHORT-NAME>PPortPrototype1</SHORT-NAME>
+                      <PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/HuaweiMDC/PlatformServiceInterface/RadarTrackServiceInterface/RadarTrackServiceInterface</PROVIDED-INTERFACE-TREF>
+                    </P-PORT-PROTOTYPE>
+                    <P-PORT-PROTOTYPE UUID="3b6bef95-8cf6-481b-923d-66967ba02bc6">
+                      <SHORT-NAME>PPortPrototype2</SHORT-NAME>
+                      <PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/HuaweiMDC/PlatformServiceInterface/RadarDetectServiceInterface/RadarDetectServiceInterface</PROVIDED-INTERFACE-TREF>
+                    </P-PORT-PROTOTYPE>
+                  </PORTS>
+                </ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
+                <ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE UUID="ec512880-79e5-4805-a829-b5ab0debc2ba">
+                  <SHORT-NAME>ussswc</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG>
+                        <SD GID="_ExtensionKey">isUser</SD>
+                        <SD GID="_Type">java.lang.Boolean</SD>
+                        <SD GID="_Value">true</SD>
+                      </SDG>
+                      <SDG>
+                        <SD GID="_ExtensionKey">libName</SD>
+                        <SD GID="_Type">java.lang.String</SD>
+                        <SD GID="_Value">ussswc</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                </ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
+                <ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE UUID="019ef646-9222-48fe-9b74-b37cae6d9a25">
+                  <SHORT-NAME>camerasurroundswc</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG>
+                        <SD GID="_ExtensionKey">isUser</SD>
+                        <SD GID="_Type">java.lang.Boolean</SD>
+                        <SD GID="_Value">true</SD>
+                      </SDG>
+                      <SDG>
+                        <SD GID="_ExtensionKey">libName</SD>
+                        <SD GID="_Type">java.lang.String</SD>
+                        <SD GID="_Value">camerasurroundswc</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                  <PORTS>
+                    <P-PORT-PROTOTYPE UUID="77218297-d9ab-4bf4-b198-556e25e38627">
+                      <SHORT-NAME>PPortPrototype1</SHORT-NAME>
+                      <PROVIDED-INTERFACE-TREF DEST="SERVICE-INTERFACE">/HuaweiMDC/PlatformServiceInterface/CameraServiceInterfacePkg/CameraDecodedServiceInterface</PROVIDED-INTERFACE-TREF>
+                    </P-PORT-PROTOTYPE>
+                  </PORTS>
+                </ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
+                <ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE UUID="645eb358-08d9-4c36-be10-4f63f4657f8d">
+                  <SHORT-NAME>imuswc</SHORT-NAME>
+                  <ADMIN-DATA>
+                    <SDGS>
+                      <SDG>
+                        <SD GID="_ExtensionKey">isUser</SD>
+                        <SD GID="_Type">java.lang.Boolean</SD>
+                        <SD GID="_Value">true</SD>
+                      </SDG>
+                      <SDG>
+                        <SD GID="_ExtensionKey">libName</SD>
+                        <SD GID="_Type">java.lang.String</SD>
+                        <SD GID="_Value">imuswc</SD>
+                      </SDG>
+                    </SDGS>
+                  </ADMIN-DATA>
+                </ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE>
+              </ELEMENTS>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

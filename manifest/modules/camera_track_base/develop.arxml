@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00048.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="4a935c14-cd3b-4a4d-9374-876f4767de82">
+      <SHORT-NAME>HuaweiMDC</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE UUID="48f409ea-c573-4e2d-bf35-e6829503c6b7">
+          <SHORT-NAME>FunctionalSoftware</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE UUID="163701dc-02cf-4a45-b977-3b10990c0a75">
+              <SHORT-NAME>CameraTrack</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE UUID="d8fc341f-6f7f-4090-a81e-39b9b0c8cb18">
+                  <SHORT-NAME>SwComponent</SHORT-NAME>
+                  <ELEMENTS>
+                    <EXECUTABLE UUID="0512cefc-8503-4804-ab01-840d1cb00edb">
+                      <SHORT-NAME>camera_track_base</SHORT-NAME>
+                      <ROOT-SW-COMPONENT-PROTOTYPE UUID="75bfef9a-cfe4-4e23-8c58-2fc29383a3e5">
+                        <SHORT-NAME>camera_track_base_rootswc</SHORT-NAME>
+                        <APPLICATION-TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/HuaweiMDC/FunctionalSoftware/CameraTrack/SwComponent/camera_track_base</APPLICATION-TYPE-TREF>
+                      </ROOT-SW-COMPONENT-PROTOTYPE>
+                    </EXECUTABLE>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

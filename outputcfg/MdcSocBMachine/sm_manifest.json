@@ -1,0 +1,682 @@
+[
+  {
+    "key": "function_groups",
+    "value": {
+      "object[]": [
+        {
+          "key": "Access",
+          "value": {
+            "object[]": [
+              {
+                "key": "initial_state",
+                "value": {
+                  "string": "Off"
+                }
+              },
+              {
+                "key": "states",
+                "value": {
+                  "object[]": [
+                    {
+                      "key": "Off",
+                      "value": {}
+                    },
+                    {
+                      "key": "Running",
+                      "value": {}
+                    }
+                  ]
+                }
+              },
+              {
+                "key": "trans_states",
+                "value": {
+                  "object[]": [
+                    {
+                      "key": "OffToRunning",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Running"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Off"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "RunningToOff",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Off"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Running"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "key": "MachineState",
+          "value": {
+            "object[]": [
+              {
+                "key": "initial_state",
+                "value": {
+                  "string": "Startup"
+                }
+              },
+              {
+                "key": "states",
+                "value": {
+                  "object[]": [
+                    {
+                      "key": "Off",
+                      "value": {}
+                    },
+                    {
+                      "key": "Reset",
+                      "value": {}
+                    },
+                    {
+                      "key": "Restart",
+                      "value": {}
+                    },
+                    {
+                      "key": "Shutdown",
+                      "value": {}
+                    },
+                    {
+                      "key": "Standby",
+                      "value": {}
+                    },
+                    {
+                      "key": "Startup",
+                      "value": {}
+                    },
+                    {
+                      "key": "Update",
+                      "value": {}
+                    },
+                    {
+                      "key": "Verify",
+                      "value": {}
+                    },
+                    {
+                      "key": "Escape",
+                      "value": {}
+                    }
+                  ]
+                }
+              },
+              {
+                "key": "trans_states",
+                "value": {
+                  "object[]": [
+                    {
+                      "key": "OffToStartup",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Startup"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Off"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "StandbyToShutdown",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Shutdown"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Standby"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "StandbyToStartup",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Startup"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Standby"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "StartupToReset",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Reset"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Startup"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "StartupToRestart",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Restart"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Startup"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "StartupToShutdown",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Shutdown"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Startup"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "StartupToStandby",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Standby"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Startup"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "StartupToUpdate",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Update"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Startup"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {
+                              "string[]": [
+                                "MachineState.Update"
+                              ]
+                            }
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "StartupToVerify",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Verify"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Startup"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "UpdateToReset",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Reset"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Update"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "UpdateToStartup",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Startup"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Update"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {
+                              "string[]": [
+                                "MachineState.Startup"
+                              ]
+                            }
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "VerifyToRestart",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Restart"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Verify"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "VerifyToStartup",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Startup"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Verify"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "OffToEscape",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Escape"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Off"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "EscapeToStartup",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Startup"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Escape"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "StartupToEscape",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Escape"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Startup"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "EscapeToUpdate",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Update"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Escape"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "UpdateToEscape",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Escape"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Update"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "key": "EscapeToReset",
+                      "value": {
+                        "object[]": [
+                          {
+                            "key": "entered_state",
+                            "value": {
+                              "string": "Reset"
+                            }
+                          },
+                          {
+                            "key": "exited_state",
+                            "value": {
+                              "string": "Escape"
+                            }
+                          },
+                          {
+                            "key": "action",
+                            "value": {}
+                          },
+                          {
+                            "key": "task",
+                            "value": {}
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+]

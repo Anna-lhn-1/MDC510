@@ -1,0 +1,20 @@
+{
+  "instanceSpecifiers": [
+    {
+      "instanceSpecifier": "camera_tracker/CameraTrackerExecutable16Prototype/",
+      "service": "/HuaweiMDC/FunctionalSoftware/Object2dArrayServiceInterface/Object2dArrayIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "11",
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/Object2dPPort_DdsProvidedServiceInstance11"
+        },
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "9",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/RPortPrototype1_DdsRequiredServiceInstance11"
+        }
+      ]
+    }
+  ]
+}

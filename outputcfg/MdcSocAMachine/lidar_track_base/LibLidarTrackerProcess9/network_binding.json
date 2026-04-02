@@ -1,0 +1,26 @@
+{
+  "instanceSpecifiers": [
+    {
+      "instanceSpecifier": "lidar_track_base/lidar_track_base_rootswc/Object3dPPort",
+      "service": "/HuaweiMDC/FunctionalSoftware/Object3dArrayServiceInterface/Object3dArrayIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5025",
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/LibObject3dPPort_DdsProvidedServiceInstance3"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "lidar_track_base/lidar_track_base_rootswc/RPortPrototype1",
+      "service": "/HuaweiMDC/FunctionalSoftware/Object3dArrayServiceInterface/Object3dArrayIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5026",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/LibRPortPrototype1_DdsRequiredServiceInstance2"
+        }
+      ]
+    }
+  ]
+}

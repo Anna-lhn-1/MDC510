@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00048.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="a0ca1f9f-8b06-40d8-be5c-60886ddb73fb">
+      <SHORT-NAME>HuaweiMDC</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE UUID="b3245e29-e8e7-457e-8cd3-426e42dbea1b">
+          <SHORT-NAME>FunctionalSoftware</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE UUID="d0266dd7-39a4-4523-8129-8a46d0d9a146">
+              <SHORT-NAME>NavigationApplication</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE UUID="afe37922-ab35-4c94-8f06-478d6cb1ab05">
+                  <SHORT-NAME>SwComponent</SHORT-NAME>
+                  <ELEMENTS>
+                    <EXECUTABLE UUID="c6bcecee-6f3d-4a71-aa4e-e05c5d80dc79">
+                      <SHORT-NAME>navigation_base</SHORT-NAME>
+                      <ROOT-SW-COMPONENT-PROTOTYPE UUID="71fb6885-9d85-4712-9702-2603610a9330">
+                        <SHORT-NAME>navigation_base_rootswc</SHORT-NAME>
+                        <APPLICATION-TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/HuaweiMDC/FunctionalSoftware/NavigationApplication/SwComponent/navigation_base</APPLICATION-TYPE-TREF>
+                      </ROOT-SW-COMPONENT-PROTOTYPE>
+                    </EXECUTABLE>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

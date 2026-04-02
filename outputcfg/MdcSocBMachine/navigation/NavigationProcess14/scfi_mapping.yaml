@@ -1,0 +1,12 @@
+identifier:
+  "MAPPING"
+description: "Mapping module"
+navigation_base:
+  sendInstanceID:
+    NavigationInfoIntf:
+        instanceId: [16,16]
+        portName: ["NavigationPPort","NavigationPPort"]
+  recvInstanceID:
+    LocationInfoIntf:
+        instanceId: [6,6]
+        portName: ["RPortPrototype1","RPortPrototype1"]

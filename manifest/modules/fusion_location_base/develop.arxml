@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns="http://autosar.org/schema/r4.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00048.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE UUID="33c41354-5029-4006-96f9-40ca1e7ba876">
+      <SHORT-NAME>HuaweiMDC</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE UUID="810ad108-72b6-4c42-8a33-109c070265a9">
+          <SHORT-NAME>FunctionalSoftware</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE UUID="d6e0380d-470f-4cc6-8614-e29fc46cb2ef">
+              <SHORT-NAME>Location</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE UUID="987553cf-04cb-436d-8381-c36b8f254812">
+                  <SHORT-NAME>SwComponent</SHORT-NAME>
+                  <ELEMENTS>
+                    <EXECUTABLE UUID="147da081-98ad-44ae-82d5-39765464d282">
+                      <SHORT-NAME>fusion_location_base</SHORT-NAME>
+                      <ROOT-SW-COMPONENT-PROTOTYPE UUID="2fd8d5d7-5a52-449d-a597-0e6cf1a10ad9">
+                        <SHORT-NAME>fusion_location_base_rootswc</SHORT-NAME>
+                        <APPLICATION-TYPE-TREF DEST="ADAPTIVE-APPLICATION-SW-COMPONENT-TYPE">/HuaweiMDC/FunctionalSoftware/Location/SwComponent/fusion_location_base</APPLICATION-TYPE-TREF>
+                      </ROOT-SW-COMPONENT-PROTOTYPE>
+                    </EXECUTABLE>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

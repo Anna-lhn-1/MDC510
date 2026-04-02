@@ -1,0 +1,26 @@
+{
+  "instanceSpecifiers": [
+    {
+      "instanceSpecifier": "navigation_base/navigation_base_rootswc/NavigationPPort",
+      "service": "/HuaweiMDC/FunctionalSoftware/NavigationInfoServiceInterface/NavigationInfoIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5020",
+          "shortName": "/HuaweiMDC/instance_manifests/providedInstances/LibNavigationPPort_DdsProvidedServiceInstance16"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "navigation_base/navigation_base_rootswc/RPortPrototype1",
+      "service": "/HuaweiMDC/FunctionalSoftware/LocationInfoServiceInterface/LocationInfoIntf",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "5021",
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/LibRPortPrototype1_DdsRequiredServiceInstance23"
+        }
+      ]
+    }
+  ]
+}

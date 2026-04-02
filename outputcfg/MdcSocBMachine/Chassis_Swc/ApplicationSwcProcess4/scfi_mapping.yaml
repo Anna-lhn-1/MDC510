@@ -1,0 +1,12 @@
+identifier:
+  "MAPPING"
+description: "Mapping module"
+chassisswc:
+  sendInstanceID:
+    ChassisReportServiceInterface:
+        instanceId: [17,17,17,17,17,17,17]
+        portName: ["PPortPrototype1","PPortPrototype1","PPortPrototype1","PPortPrototype1","PPortPrototype1","PPortPrototype1","PPortPrototype1"]
+  recvInstanceID:
+    ChassisCommandServiceInterface:
+        instanceId: [12,12,12,12,12,12,12]
+        portName: ["RPortPrototype1","RPortPrototype1","RPortPrototype1","RPortPrototype1","RPortPrototype1","RPortPrototype1","RPortPrototype1"]
